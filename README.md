@@ -41,7 +41,7 @@ If you have been stuck in the cycle of shipping, getting complaints, panicking, 
 
 - [Fast by Default](https://fastbydefault.com): a development methodology for keeping software fast from the outset and throughout a project
 - [playwright-soak-test](https://github.com/denodell/playwright-soak-test): a Playwright fixture that repeats a flow, advances the virtual clock, reads DOM node and listener counts, and fails when they climb past their thresholds
-- [ByteShrink](https://github.com/denodell/byteshrink.dev): analyzes and optimizes JavaScript bundles from `package.json`
+- [Tuppence](https://github.com/denodell/tuppence): adds performance tracks for Lit, Stencil and other web components to your Chrome DevTools Performance panel - useful for debugging!
 - [Frogger](https://github.com/denodell/frogger): the arcade game rendered in a `<canvas>`, from my 2014 book
 
 ---
