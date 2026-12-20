@@ -6,7 +6,7 @@ I write about that at [denodell.com](https://denodell.com?utm_source=github&utm_
 
 ---
 
-## Fast by Default: Practical Performance Engineering
+## 📖 Fast by Default: Practical Performance Engineering
 
 My new book with Manning is in early access. It covers how to build software that is fast from the start, rather than fast after a firefight, with examples spanning web, backend, mobile, and desktop. The first eight chapters are out now, covering the business cost of slow performance, user-centered goals, critical paths, and architectural patterns for speed.
 
