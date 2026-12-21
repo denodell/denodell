@@ -25,7 +25,7 @@ If you have been stuck in the cycle of shipping, getting complaints, panicking, 
 - Technical reviewer for O'Reilly Media
 - Two JavaScript books cited in academic research, held in hundreds of libraries worldwide, and used in university courses in the U.S., Spain, Sweden, and beyond
 - Writing featured in JavaScript Weekly, Frontend Focus, CSS Weekly, and 10+ other developer newsletters, and translated or covered in Spanish, Chinese, Korean, Polish, Japanese, and Russian
-- Global Head of Web Development at AKQA (Nike, Ferrari, MINI, UNICEF), Lead Frontend Engineer at Volvo Cars, and most recently Canva
+- Global Head of Web Development at AKQA (Nike, Ferrari, MINI, UNICEF), Lead Frontend Engineer at Volvo Cars, and most recently a Staff Engineer at Canva
 
 ---
 
@@ -48,6 +48,7 @@ If you have been stuck in the cycle of shipping, getting complaints, panicking, 
 
 ## Writing
 
+- [Chrome DevTools Performance Tracks for Web Components](https://denodell.com/blog/chrome-devtools-performance-tracks-for-web-components?utm_source=github&utm_medium=profile&utm_campaign=personal_readme)
 - [Design Systems Should Be Fast By Default](https://denodell.com/blog/design-systems-should-be-fast-by-default?utm_source=github&utm_medium=profile&utm_campaign=personal_readme)
 - [Your SPA Is Leaking Memory. Soak Test It](https://denodell.com/blog/your-spa-is-leaking-memory-soak-test-it?utm_source=github&utm_medium=profile&utm_campaign=personal_readme)
 - [Browsers Treat Big Sites Differently](https://denodell.com/blog/browsers-treat-big-sites-differently?utm_source=github&utm_medium=profile&utm_campaign=personal_readme)
